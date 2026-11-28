@@ -23,7 +23,7 @@ export class Bot {
             RIGHT: "rightarrow" as Key,
             LEFT: "leftarrow" as Key,
             UP: "uparrow" as Key,
-            DOWN: "downarrow as Key",
+            DOWN: "downarrow" as Key,
         },
         RETURN: "return" as Key,
         ENTER: "return" as Key,
